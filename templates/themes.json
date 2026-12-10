@@ -1,7 +1,7 @@
 {
   "version": "0.1",
-  "description": "Deck themes. Every theme follows the same 2020+ grammar (D8); only colors and fonts change. Source of truth for the renderer; mirrors the Figma 'Theme' variable collection (file xve9JsL0BllnkfBzqztLYV, page 05 Decisions). 7 themes (Teal was dropped on 2026-11-05: too close to Forest). Names are neutral on purpose: no firm names in the product.",
-  "default_theme": "navy",
+  "description": "Deck themes. Every theme follows the same 2020+ grammar (D8); only colors and fonts change. Source of truth for the renderer; mirrors the Figma 'Theme' variable collection (file xve9JsL0BllnkfBzqztLYV, page 05 Decisions). 7 themes (Teal was dropped on 2026-11-05: too close to Forest). Names are neutral on purpose: no firm names in the product. SMAART fork (smaartdaniel/hire-your-mck) adds 'smaart' from SMAART Company brand tokens (navy #0D004C, green #39B54A, indigo tint #EEEDF6) and makes it the default.",
+  "default_theme": "smaart",
   "default_font_pair": "georgia-arial",
   "roles": {
     "title": "Action title and dark text",
@@ -13,6 +13,17 @@
     "big_number": "Big number in the sidebar or KPI tiles"
   },
   "themes": {
+    "smaart": {
+      "label": "SMAART",
+      "font_pair": "georgia-arial",
+      "title": "#0D004C",
+      "primary": "#0D004C",
+      "highlight": "#39B54A",
+      "other_bars": "#C2BFD2",
+      "sidebar": "#EEEDF6",
+      "sidebar_text": "#0D004C",
+      "big_number": "#39B54A"
+    },
     "navy": {
       "label": "Navy",
       "font_pair": "georgia-arial",

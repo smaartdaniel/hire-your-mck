@@ -55,7 +55,7 @@ Under the title on every chart slide: `**Metric**, unit, period` → "**Operatin
 Vary them across the deck; see `archetypes.md`. Do not label a conclusion "So what" or "Bottom line".
 
 ## Themes
-`meta.theme`: `navy` (default; deep navy + electric blue), `crimson` (charcoal + one red), `forest` (deep green), `mono` (black and white, prints well), `vivid` (startup pitch: violet + coral), `slate` (steel blue + amber), `terracotta` (warm earth). Every theme keeps the same grammar: one highlight color, flat charts, no gridlines, direct labels.
+`meta.theme`: `smaart` (default in the SMAART fork; SMAART navy #0D004C + green #39B54A, indigo-tint sidebar), `navy` (deep navy + electric blue), `crimson` (charcoal + one red), `forest` (deep green), `mono` (black and white, prints well), `vivid` (startup pitch: violet + coral), `slate` (steel blue + amber), `terracotta` (warm earth). Every theme keeps the same grammar: one highlight color, flat charts, no gridlines, direct labels.
 
 Fonts default to Georgia (titles) + Arial (body), installed everywhere. Others: `aptos-serif-aptos` (Microsoft 365 only), `arial`, `calibri`, `aptos`.
 

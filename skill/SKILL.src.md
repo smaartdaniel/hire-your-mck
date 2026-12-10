@@ -62,7 +62,7 @@ Ask these together, as multiple choice, in this option order:
    If the first message already names the mode ("deep deck", "ghost deck", "one slide"), do not ask this question.
 2. **Your material:** I have research or files to share (upload or paste next) · I already pasted it · no material: search the web · no material: leave data as placeholders.
 3. **Audience and decision:** 2–3 likely options for this topic (e.g. "CEO: approve or reject", "Board: update", "Team: align on a plan").
-4. **Look:** the themes in `references/style.md`, each with a 3–5 word description — `navy` (Recommended: deep navy, one blue accent) · `crimson` (charcoal, one red) · `forest` (deep green) · `mono` (black and white, prints well) · `vivid` (startup pitch, violet and coral) · `slate` (steel blue and amber) · `terracotta` (warm earth). If the tool caps options at four, show navy, mono, vivid and slate, and let the user type another.
+4. **Look:** the themes in `references/style.md`, each with a 3–5 word description — `smaart` (Recommended for SMAART work: SMAART navy, one green accent) · `navy` (deep navy, one blue accent) · `crimson` (charcoal, one red) · `forest` (deep green) · `mono` (black and white, prints well) · `vivid` (startup pitch, violet and coral) · `slate` (steel blue and amber) · `terracotta` (warm earth). If the tool caps options at four, show smaart, navy, mono and slate, and let the user type another.
 
 If the user chose "I have research", wait for it before Step 1.
 
@@ -145,7 +145,7 @@ Then judge what the script cannot check, slide by slide, and fix what fails:
 ### Step 5 · Render and deliver
 Run `render.py`. It prints `warn:` lines, each with its page and slide id, for layout problems it can detect (text running into the element below, a rule or the edge of its panel, text spilling out of a shape, shapes off the slide, an exec summary that does not fit at full size, chart bars too thin or narrow for their names and values, body text that only fits below 12 pt or captions below 10 pt). Fix every one by shortening the text (the shrink warning says about how much), dropping a bullet or a sidebar row, giving a crowded chart a full-width panel or fewer bars, or splitting the slide, then render again until none are left. Give the user the `.pptx` and the `-sources.xlsx`, then a short note: slide count, theme, how many numbers are sourced, and the list of placeholders still open with the data each one needs.
 
-Offer the next useful step: fill the open placeholders, switch theme (`navy` default; `crimson`, `forest`, `mono`, `vivid`, `slate`, `terracotta`), or turn a flow deck into a detailed one (same spec, fill the data).
+Offer the next useful step: fill the open placeholders, switch theme (`smaart` default; `navy`, `crimson`, `forest`, `mono`, `vivid`, `slate`, `terracotta`), or turn a flow deck into a detailed one (same spec, fill the data).
 
 ## Never
 - Never put a number on a slide without a `data_point` that has a source. No round "illustrative" numbers.

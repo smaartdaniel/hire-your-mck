@@ -21,7 +21,7 @@ The spec is one JSON file (schema: `scripts/storyline.schema.json`, JSON Schema 
 
 - `exec_summary[]`: `{id, text, supports: [slide ids], sub_points: [{text, slide_id}]}` (2–3 sub_points each). Exec item id = section id.
 - `next_steps[]`: `{action, owner, timing}`, 3–5 items. Shown on the end page.
-- `meta.theme`: `navy` (default), `crimson`, `forest`, `mono`, `vivid`, `slate`, `terracotta`. `meta.font_pair` overrides the theme's fonts (`georgia-arial` default, `aptos-serif-aptos`, `arial`, `calibri`, `aptos`).
+- `meta.theme`: `smaart` (default), `navy`, `crimson`, `forest`, `mono`, `vivid`, `slate`, `terracotta`. `meta.font_pair` overrides the theme's fonts (`georgia-arial` default, `aptos-serif-aptos`, `arial`, `calibri`, `aptos`).
 - Never put a firm's name in `company_name`; use the user's company.
 
 ### Decision audit (`deck_detailed`, `deck_deep`)

@@ -127,6 +127,7 @@
         },
         "theme": {
           "enum": [
+            "smaart",
             "navy",
             "crimson",
             "forest",
@@ -135,7 +136,7 @@
             "slate",
             "terracotta"
           ],
-          "default": "navy",
+          "default": "smaart",
           "description": "Color theme from templates/themes.json. Grammar is the same for every theme (D8)."
         },
         "font_pair": {
